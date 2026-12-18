@@ -15,7 +15,7 @@ jobs:
       tag_name: ${{ steps.release.outputs.tag_name }}
     steps:
       # A personal access token, so the release PR triggers CI like any other PR.
-      - uses: googleapis/release-please-action@v5.0.0
+      - uses: googleapis/release-please-action@v5.0.3
         id: release
         with:
           token: ${{ secrets.RELEASE_PLEASE_TOKEN }}
